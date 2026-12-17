@@ -1,4 +1,4 @@
-# 1. Název hry - Grid Sequence
+# Grid Sequence
 
 Autor: Adam Řezáč
 
