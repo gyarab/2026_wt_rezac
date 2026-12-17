@@ -22,9 +22,9 @@ Autor: Adam Řezáč
 ![Wireframe mobil](wireframe-mobil.jpg)
 
 ## 3. Assets 
-* Použité obrázky budou ve složce img/.
+* Nebyly použity žádné konkrétní obrázky, tudíž je složka img/ prázdná.
 
 ## 4. Zdroje
 * Šablony a cheetsheet podklady z repozitáře 2026_wt_chalupnicek.
 * Bootstrap 6 dokumentace.
-* Claude AI/Gemini AI - pude ve zdrojovém kódu zvýrazněno, na které části se potencionálně podíleli
+* Claude AI/Gemini AI 
